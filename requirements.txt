@@ -1,0 +1,15 @@
+# Backend
+fastapi>=0.115,<0.116
+uvicorn[standard]>=0.32,<0.33
+pydantic>=2.9,<3
+python-dotenv>=1.0,<2
+
+# RAG: embeddings + LLM providers (LangChain)
+sentence-transformers>=3.2,<4
+langchain-core>=0.3,<0.4
+langchain-openai>=0.2,<0.3
+langchain-ollama>=0.2,<0.3
+
+# Demo UI
+streamlit>=1.40,<1.41
+requests>=2.32,<3

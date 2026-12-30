@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_data/
+.streamlit/
+.DS_Store
